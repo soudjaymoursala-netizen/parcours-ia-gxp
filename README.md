@@ -12,8 +12,8 @@ Plan détaillé et sources : [document du parcours](https://claude.ai/artifact/M
 
 | Indicateur | Valeur |
 | --- | --- |
-| Heures | `░░░░░░░░░░░░░░░░░░░░` 0.0 / 365 h (0 %) |
-| Éléments terminés | `░░░░░░░░░░░░░░░░░░░░` 0 / 21 (0 %) |
+| Heures | `░░░░░░░░░░░░░░░░░░░░` 0.0 / 400 h (0 %) |
+| Éléments terminés | `░░░░░░░░░░░░░░░░░░░░` 0 / 28 (0 %) |
 | Certificats obtenus | 1 |
 | Démarrage | 04/01/2027 |
 
@@ -23,7 +23,8 @@ Plan détaillé et sources : [document du parcours](https://claude.ai/artifact/M
 | Phase 2 — Machine Learning | 30/04/2027 | 0/5 | `░░░░░░░░░░` 0/100 h |
 | Phase 3 — IA générative, RAG et agents | 30/06/2027 | 0/4 | `░░░░░░░░░░` 0/100 h |
 | Phase 4 — Microsoft Azure AI | 31/07/2027 | 0/4 | `░░░░░░░░░░` 0/50 h |
-| Phase 5 — Validation et gouvernance de l'IA en GxP | 31/08/2027 | 0/1 | `░░░░░░░░░░` 0/15 h |
+| Phase 5 — Validation et gouvernance de l'IA en GxP | 31/08/2027 | 0/8 | `░░░░░░░░░░` 0/50 h |
+| Option — AI-103 (mois 9) | 30/09/2027 | 0/1 | `░░░░░░░░░░` 0/0 h |
 
 **Prochaines étapes :** [CS50's Introduction to Programming with Python (CS50P)](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/2) · [Kaggle Learn — Python](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/3) · [Kaggle Learn — Pandas](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/4)
 <!-- DASHBOARD:END -->

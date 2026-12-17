@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:39:22+00:00",
+ "generated_at": "2026-12-17T13:39:31+00:00",
  "milestones": [
   {
    "number": 1,
@@ -576,6 +576,200 @@
     "organisme": "Université d'Helsinki",
     "certificat": "gratuit",
     "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 23,
+   "title": "EU GMP Annex 22 (projet) + Annex 11 révisée + Chapitre 4",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/23",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "lecture"
+   ],
+   "milestone": 5,
+   "meta": {
+    "id": "p5-annex22",
+    "phase": 5,
+    "type": "lecture",
+    "heures": 8.0,
+    "lien": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en",
+    "organisme": "Commission européenne / EMA",
+    "certificat": "aucun",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 24,
+   "title": "ISPE GAMP Guide: Artificial Intelligence",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/24",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "lecture"
+   ],
+   "milestone": 5,
+   "meta": {
+    "id": "p5-gamp-ai",
+    "phase": 5,
+    "type": "lecture",
+    "heures": 4.0,
+    "lien": "https://ispe.org/publications/guidance-documents/gamp-guide-artificial-intelligence",
+    "organisme": "ISPE",
+    "certificat": "aucun",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 25,
+   "title": "EU AI Act (Règl. 2024/1689) + Digital Omnibus (Règl. 2026/1744)",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/25",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "lecture"
+   ],
+   "milestone": 5,
+   "meta": {
+    "id": "p5-ai-act",
+    "phase": 5,
+    "type": "lecture",
+    "heures": 4.0,
+    "lien": "https://www.regulation-ai.eu/en/omnibus/",
+    "organisme": "Union européenne",
+    "certificat": "aucun",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 26,
+   "title": "FDA guidance IA et décision réglementaire + principes EMA-FDA",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/26",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "lecture"
+   ],
+   "milestone": 5,
+   "meta": {
+    "id": "p5-fda-ema",
+    "phase": 5,
+    "type": "lecture",
+    "heures": 3.0,
+    "lien": "``` https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological ```",
+    "organisme": "FDA / EMA",
+    "certificat": "aucun",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 27,
+   "title": "NIST AI Risk Management Framework",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/27",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "lecture"
+   ],
+   "milestone": 5,
+   "meta": {
+    "id": "p5-nist-rmf",
+    "phase": 5,
+    "type": "lecture",
+    "heures": 2.0,
+    "lien": "https://www.nist.gov/itl/ai-risk-management-framework",
+    "organisme": "NIST",
+    "certificat": "aucun",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 28,
+   "title": "Projet final — Dossier de validation d'un système IA",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/28",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "projet"
+   ],
+   "milestone": 5,
+   "meta": {
+    "id": "p5-dossier-validation",
+    "phase": 5,
+    "type": "projet",
+    "heures": 12.0,
+    "lien": "https://ispe.org/publications/guidance-documents/gamp-guide-artificial-intelligence",
+    "organisme": "Portfolio",
+    "certificat": "portfolio",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 29,
+   "title": "Article LinkedIn « Valider un système IA sous Annex 22 »",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/29",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "projet"
+   ],
+   "milestone": 5,
+   "meta": {
+    "id": "p5-article-linkedin",
+    "phase": 5,
+    "type": "projet",
+    "heures": 2.0,
+    "lien": "https://www.linkedin.com/",
+    "organisme": "Portfolio",
+    "certificat": "portfolio",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 30,
+   "title": "AI-103 — Azure AI Apps and Agents Developer Associate",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/30",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "examen",
+    "certificat-payant",
+    "optionnel"
+   ],
+   "milestone": 6,
+   "meta": {
+    "id": "p6-ai103",
+    "phase": 6,
+    "type": "examen",
+    "heures": 0.0,
+    "lien": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
+    "organisme": "Microsoft",
+    "certificat": "payant",
+    "optionnel": true
    },
    "logs": [],
    "certificat_url": null
