@@ -177,7 +177,8 @@
     const planned = c.reduce((s, i) => s + i.meta.heures, 0);
     const done = c.filter((i) => i.state === "closed").length;
     const hours = c.reduce((s, i) => s + logged(i), 0);
-    const certItems = SNAP.items.filter((i) => !i.meta.optionnel && ["gratuit", "payant", "obtenu"].includes(i.meta.certificat));
+    const certItems = c.filter((i) => ["gratuit", "payant"].includes(i.meta.certificat));
+    const acquis = SNAP.items.filter((i) => i.meta.phase === 0).length;
     const certs = certItems.filter((i) => i.state === "closed").length;
     const start = new Date(PLAN.debut + "T00:00:00");
     const now = new Date();
@@ -198,7 +199,7 @@
     $("#kpis").innerHTML = `
       <div class="kpi"><div class="lbl">Heures réalisées</div><div class="val">${fmtH(hours)} <small>/ ${planned} h</small></div><div class="bar"><span style="width:${pctH}%"></span></div>${rythme}</div>
       <div class="kpi"><div class="lbl">Éléments terminés</div><div class="val">${done} <small>/ ${c.length}</small></div><div class="bar done"><span style="width:${pctI}%"></span></div><div class="hint muted">${Math.round(pctI)} % du parcours</div></div>
-      <div class="kpi"><div class="lbl">Certificats obtenus</div><div class="val">${certs} <small>/ ${certItems.length}</small></div><div class="hint muted">dont 1 déjà acquis</div></div>
+      <div class="kpi"><div class="lbl">Certificats obtenus</div><div class="val">${certs} <small>/ ${certItems.length}</small></div><div class="hint muted">${acquis ? `+ ${acquis} acquis avant le parcours` : "du parcours"}</div></div>
       <div class="kpi"><div class="lbl">Cette semaine</div><div class="val">${fmtH(thisWeek)} <small>/ ${perWeek} h</small></div><div class="bar"><span style="width:${Math.min(100, (thisWeek / perWeek) * 100)}%"></span></div><div class="hint muted">semaine du ${weekStart(now).toLocaleDateString("fr-FR", { day: "2-digit", month: "short" })}</div></div>`;
 
     renderChart(perWeek);

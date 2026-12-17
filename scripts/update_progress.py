@@ -83,6 +83,10 @@ def build():
             "milestones": ms, "items": items}
 
 
+def fr(x):
+    return f"{x:.1f}".rstrip("0").rstrip(".").replace(".", ",")
+
+
 def bar(pct, width=20):
     full = round(pct / 100 * width)
     return "█" * full + "░" * (width - full)
@@ -93,8 +97,10 @@ def readme_block(snap):
     planned = sum(i["meta"]["heures"] for i in core)
     logged = sum(sum(l["heures"] for l in i["logs"]) for i in core)
     done = sum(1 for i in core if i["state"] == "closed")
-    certs = sum(1 for i in snap["items"] if i["state"] == "closed"
-                and i["meta"].get("certificat") in ("gratuit", "payant", "obtenu"))
+    certs = sum(1 for i in core if i["state"] == "closed"
+                and i["meta"].get("certificat") in ("gratuit", "payant"))
+    cert_total = sum(1 for i in core if i["meta"].get("certificat") in ("gratuit", "payant"))
+    acquis = sum(1 for i in snap["items"] if i["meta"]["phase"] == 0)
     pct_h = min(100, logged / planned * 100) if planned else 0
     pct_i = done / len(core) * 100 if core else 0
 
@@ -111,13 +117,14 @@ def readme_block(snap):
         "",
         f"| Indicateur | Valeur |",
         f"| --- | --- |",
-        f"| Heures | `{bar(pct_h)}` {logged:.1f} / {planned:.0f} h ({pct_h:.0f} %) |",
+        f"| Heures | `{bar(pct_h)}` {fr(logged)} / {planned:.0f} h ({pct_h:.0f} %) |",
         f"| Éléments terminés | `{bar(pct_i)}` {done} / {len(core)} ({pct_i:.0f} %) |",
-        f"| Certificats obtenus | {certs} |",
+        f"| Certificats du parcours | {certs} / {cert_total}"
+        + (f" (+ {acquis} déjà acquis avant le parcours)" if acquis else "") + " |",
     ]
     if today >= start:
         signe = "avance" if delta >= 0 else "retard"
-        lines.append(f"| Rythme (12 h/sem) | {abs(delta):.1f} h d'{signe} sur le plan |")
+        lines.append(f"| Rythme (12 h/sem) | {fr(abs(delta))} h d'{signe} sur le plan |")
     else:
         lines.append(f"| Démarrage | {start.strftime('%d/%m/%Y')} |")
     lines += ["", "| Phase | Échéance | Terminé | Heures |", "| --- | --- | --- | --- |"]

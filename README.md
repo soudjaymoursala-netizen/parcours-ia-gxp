@@ -50,7 +50,7 @@ affichent la même chose, partout, sans base de données à maintenir.
 1. **Initialiser** : onglet **Actions** → « Initialiser le suivi » → **Run workflow**.
    Cela crée les labels, les 6 milestones et une issue par élément du parcours.
 2. **Activer le site** : **Settings → Pages** → Source « Deploy from a branch »,
-   branche `main`, dossier `/docs`. Le site sera à `https://<ton-compte>.github.io/parcours-ia-gxp/`.
+   branche `main`, dossier `/docs` (ou `/ (root)` : une page redirige vers `docs/`). Le site sera à `https://<ton-compte>.github.io/parcours-ia-gxp/`.
 3. **Autoriser les modifications depuis le site** : crée un
    [jeton fine-grained](https://github.com/settings/personal-access-tokens/new)
    limité à ce dépôt, permission **Issues : Read and write**. Colle-le dans ⚙︎ Réglages du site
