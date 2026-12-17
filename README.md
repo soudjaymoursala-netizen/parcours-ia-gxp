@@ -8,7 +8,21 @@ Plan détaillé et sources : [document du parcours](https://claude.ai/artifact/M
 ## Tableau de bord
 
 <!-- DASHBOARD:START -->
-_Le tableau de bord se remplit automatiquement après l'initialisation (voir ci-dessous)._
+**Mis à jour :** 17/12/2026 · [Ouvrir le tableau de bord](https://soudjaymoursala-netizen.github.io/parcours-ia-gxp/)
+
+| Indicateur | Valeur |
+| --- | --- |
+| Heures | `░░░░░░░░░░░░░░░░░░░░` 0.0 / 120 h (0 %) |
+| Éléments terminés | `░░░░░░░░░░░░░░░░░░░░` 0 / 9 (0 %) |
+| Certificats obtenus | 1 |
+| Démarrage | 04/01/2027 |
+
+| Phase | Échéance | Terminé | Heures |
+| --- | --- | --- | --- |
+| Phase 1 — Python, données et fondamentaux | 28/02/2027 | 0/7 | `░░░░░░░░░░` 0/100 h |
+| Phase 2 — Machine Learning | 30/04/2027 | 0/2 | `░░░░░░░░░░` 0/20 h |
+
+**Prochaines étapes :** [CS50's Introduction to Programming with Python (CS50P)](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/2) · [Kaggle Learn — Python](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/3) · [Kaggle Learn — Pandas](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/4)
 <!-- DASHBOARD:END -->
 
 ## Comment ça marche
