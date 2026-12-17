@@ -1,0 +1,400 @@
+{
+  "titre": "Parcours IA gratuit et certifiant — profil CSV pharma",
+  "debut": "2027-01-04",
+  "heures_par_semaine": 12,
+  "document_source": "https://claude.ai/artifact/MUvrjvU1cPLAuGqiAGZTDz",
+  "phases": [
+    {
+      "num": 1,
+      "titre": "Phase 1 — Python, données et fondamentaux",
+      "echeance": "2027-02-28",
+      "heures": 100,
+      "jalon": "5 certificats gratuits (CS50P, 3 Kaggle, Elements of AI) + projet 1 en ligne."
+    },
+    {
+      "num": 2,
+      "titre": "Phase 2 — Machine Learning",
+      "echeance": "2027-04-30",
+      "heures": 100,
+      "jalon": "CS50 AI + 2 Kaggle (Intro ML, Intermediate ML) + projet 2."
+    },
+    {
+      "num": 3,
+      "titre": "Phase 3 — IA générative, RAG et agents",
+      "echeance": "2027-06-30",
+      "heures": 100,
+      "jalon": "Certificat Hugging Face Agents + projet 3 avec rapport d'évaluation."
+    },
+    {
+      "num": 4,
+      "titre": "Phase 4 — Microsoft Azure AI",
+      "echeance": "2027-07-31",
+      "heures": 50,
+      "jalon": "AI-901 réussi + Applied Skills + projet 3 déployé sur Azure AI Foundry."
+    },
+    {
+      "num": 5,
+      "titre": "Phase 5 — Validation et gouvernance de l'IA en GxP",
+      "echeance": "2027-08-31",
+      "heures": 50,
+      "jalon": "Certificat Ethics of AI + dossier de validation publié + article LinkedIn."
+    },
+    {
+      "num": 6,
+      "titre": "Option — AI-103 (mois 9)",
+      "echeance": "2027-09-30",
+      "heures": 0,
+      "jalon": "Certification Azure AI Apps and Agents Developer Associate (optionnelle)."
+    }
+  ],
+  "elements": [
+    {
+      "id": "p0-linkedin-genai",
+      "phase": 0,
+      "type": "formation",
+      "titre": "Préparer votre carrière dans l'IA générative",
+      "organisme": "Microsoft × LinkedIn Learning",
+      "heures": 0,
+      "certificat": "obtenu",
+      "lien": "https://www.linkedin.com/learning/paths/career-essentials-in-generative-ai-by-microsoft-and-linkedin",
+      "deja_fait": true,
+      "notes": "Déjà obtenue avant le parcours."
+    },
+    {
+      "id": "p1-cs50p",
+      "phase": 1,
+      "type": "formation",
+      "titre": "CS50's Introduction to Programming with Python (CS50P)",
+      "organisme": "Harvard",
+      "heures": 50,
+      "certificat": "gratuit",
+      "lien": "https://cs50.harvard.edu/python/",
+      "notes": "Certificat CS50 gratuit ; certificat edX vérifié payant (facultatif)."
+    },
+    {
+      "id": "p1-kaggle-python",
+      "phase": 1,
+      "type": "formation",
+      "titre": "Kaggle Learn — Python",
+      "organisme": "Kaggle (Google)",
+      "heures": 5,
+      "certificat": "gratuit",
+      "lien": "https://www.kaggle.com/learn/python"
+    },
+    {
+      "id": "p1-kaggle-pandas",
+      "phase": 1,
+      "type": "formation",
+      "titre": "Kaggle Learn — Pandas",
+      "organisme": "Kaggle (Google)",
+      "heures": 5,
+      "certificat": "gratuit",
+      "lien": "https://www.kaggle.com/learn/pandas"
+    },
+    {
+      "id": "p1-kaggle-dataviz",
+      "phase": 1,
+      "type": "formation",
+      "titre": "Kaggle Learn — Data Visualization",
+      "organisme": "Kaggle (Google)",
+      "heures": 5,
+      "certificat": "gratuit",
+      "lien": "https://www.kaggle.com/learn/data-visualization"
+    },
+    {
+      "id": "p1-elements-ai",
+      "phase": 1,
+      "type": "formation",
+      "titre": "Elements of AI (version accélérée)",
+      "organisme": "Université d'Helsinki",
+      "heures": 15,
+      "certificat": "gratuit",
+      "lien": "https://www.elementsofai.com/",
+      "notes": "Survoler les chapitres 1 et 2 (déjà vus sur LinkedIn), faire tous les exercices."
+    },
+    {
+      "id": "p1-stats",
+      "phase": 1,
+      "type": "formation",
+      "titre": "Statistiques de base (Statistics and probability, chapitres essentiels)",
+      "organisme": "Khan Academy",
+      "heures": 10,
+      "certificat": "aucun",
+      "lien": "https://www.khanacademy.org/math/statistics-probability"
+    },
+    {
+      "id": "p1-projet1",
+      "phase": 1,
+      "type": "projet",
+      "titre": "Projet 1 — Analyse des observations d'inspection FDA",
+      "organisme": "Portfolio",
+      "heures": 10,
+      "certificat": "portfolio",
+      "lien": "https://datadashboard.fda.gov/",
+      "notes": "Données publiques FDA Data Dashboard (483 / citations), nettoyage pandas, tableau de bord des tendances. Publier le notebook sur GitHub.",
+      "taches": [
+        "Télécharger les données du FDA Data Dashboard",
+        "Nettoyer et explorer avec pandas",
+        "Tableau de bord des tendances (data integrity, systèmes informatisés)",
+        "Notebook commenté publié sur GitHub (README FR/EN)"
+      ]
+    },
+    {
+      "id": "p2-mlcc",
+      "phase": 2,
+      "type": "formation",
+      "titre": "Machine Learning Crash Course",
+      "organisme": "Google",
+      "heures": 15,
+      "certificat": "badges",
+      "lien": "https://developers.google.com/machine-learning/crash-course",
+      "notes": "Badges Google Developer, pas de certificat."
+    },
+    {
+      "id": "p2-kaggle-intro-ml",
+      "phase": 2,
+      "type": "formation",
+      "titre": "Kaggle Learn — Intro to Machine Learning",
+      "organisme": "Kaggle (Google)",
+      "heures": 5,
+      "certificat": "gratuit",
+      "lien": "https://www.kaggle.com/learn/intro-to-machine-learning"
+    },
+    {
+      "id": "p2-kaggle-inter-ml",
+      "phase": 2,
+      "type": "formation",
+      "titre": "Kaggle Learn — Intermediate Machine Learning",
+      "organisme": "Kaggle (Google)",
+      "heures": 5,
+      "certificat": "gratuit",
+      "lien": "https://www.kaggle.com/learn/intermediate-machine-learning"
+    },
+    {
+      "id": "p2-cs50ai",
+      "phase": 2,
+      "type": "formation",
+      "titre": "CS50's Introduction to AI with Python",
+      "organisme": "Harvard",
+      "heures": 60,
+      "certificat": "gratuit",
+      "lien": "https://cs50.harvard.edu/ai/"
+    },
+    {
+      "id": "p2-projet2",
+      "phase": 2,
+      "type": "projet",
+      "titre": "Projet 2 — Détection d'anomalies sur données de procédé (SECOM)",
+      "organisme": "Portfolio",
+      "heures": 15,
+      "certificat": "portfolio",
+      "lien": "https://archive.ics.uci.edu/dataset/179/secom",
+      "notes": "Documenter usage prévu, données d'entraînement/test indépendantes, métriques et seuils d'acceptation (esprit Annex 22).",
+      "taches": [
+        "Définir l'usage prévu et la criticité",
+        "Séparer données d'entraînement et de test indépendantes",
+        "Entraîner et comparer les modèles",
+        "Fixer métriques et critères d'acceptation",
+        "Publier sur GitHub"
+      ]
+    },
+    {
+      "id": "p3-hf-llm",
+      "phase": 3,
+      "type": "formation",
+      "titre": "LLM Course (Transformers, fine-tuning)",
+      "organisme": "Hugging Face",
+      "heures": 35,
+      "certificat": "aucun",
+      "lien": "https://huggingface.co/learn/llm-course",
+      "notes": "Pas de certificat officiel garanti."
+    },
+    {
+      "id": "p3-hf-agents",
+      "phase": 3,
+      "type": "formation",
+      "titre": "AI Agents Course",
+      "organisme": "Hugging Face",
+      "heures": 35,
+      "certificat": "gratuit",
+      "lien": "https://huggingface.co/learn/agents-course",
+      "notes": "Certificat si score > 30 % à l'unité finale."
+    },
+    {
+      "id": "p3-dlai-rag",
+      "phase": 3,
+      "type": "formation",
+      "titre": "Short courses RAG et évaluation des LLM",
+      "organisme": "DeepLearning.AI",
+      "heures": 10,
+      "certificat": "aucun",
+      "lien": "https://www.deeplearning.ai/short-courses/"
+    },
+    {
+      "id": "p3-projet3",
+      "phase": 3,
+      "type": "projet",
+      "titre": "Projet 3 — Assistant réglementaire GxP (RAG)",
+      "organisme": "Portfolio",
+      "heures": 20,
+      "certificat": "portfolio",
+      "lien": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en",
+      "notes": "Corpus public (EU GMP Annex 11 et 15, ICH Q9(R1), Q10, guides FDA), citations des sources, évaluation chiffrée, humain dans la boucle.",
+      "taches": [
+        "Constituer le corpus de textes publics",
+        "Pipeline RAG avec citations",
+        "Jeu de questions de test + évaluation (exactitude, citations, hallucinations)",
+        "Garde-fou « l'humain valide »",
+        "Rapport d'évaluation publié"
+      ]
+    },
+    {
+      "id": "p4-mslearn-ai901",
+      "phase": 4,
+      "type": "formation",
+      "titre": "Parcours Microsoft Learn AI-901",
+      "organisme": "Microsoft",
+      "heures": 15,
+      "certificat": "aucun",
+      "lien": "https://learn.microsoft.com/en-us/credentials/certifications/exams/AI-901",
+      "notes": "Formation gratuite, prépare l'examen."
+    },
+    {
+      "id": "p4-exam-ai901",
+      "phase": 4,
+      "type": "examen",
+      "titre": "Examen AI-901 — Azure AI Fundamentals",
+      "organisme": "Microsoft",
+      "heures": 0,
+      "certificat": "payant",
+      "lien": "https://learn.microsoft.com/en-us/credentials/certifications/exams/AI-901",
+      "notes": "~99 $ (prix selon pays). Guetter les bons gratuits des Microsoft Virtual Training Days."
+    },
+    {
+      "id": "p4-applied-skills",
+      "phase": 4,
+      "type": "formation",
+      "titre": "Microsoft Applied Skills — agents Microsoft Foundry",
+      "organisme": "Microsoft",
+      "heures": 15,
+      "certificat": "gratuit",
+      "lien": "https://learn.microsoft.com/en-gb/credentials/applied-skills",
+      "notes": "Évaluation en lab, gratuite à ce jour (vérifier à l'inscription)."
+    },
+    {
+      "id": "p4-deploy-projet3",
+      "phase": 4,
+      "type": "projet",
+      "titre": "Déployer le projet 3 sur Azure AI Foundry",
+      "organisme": "Portfolio",
+      "heures": 20,
+      "certificat": "portfolio",
+      "lien": "https://ai.azure.com/"
+    },
+    {
+      "id": "p5-ethics-ai",
+      "phase": 5,
+      "type": "formation",
+      "titre": "Ethics of AI (MOOC)",
+      "organisme": "Université d'Helsinki",
+      "heures": 15,
+      "certificat": "gratuit",
+      "lien": "https://ethics-of-ai.mooc.fi/"
+    },
+    {
+      "id": "p5-annex22",
+      "phase": 5,
+      "type": "lecture",
+      "titre": "EU GMP Annex 22 (projet) + Annex 11 révisée + Chapitre 4",
+      "organisme": "Commission européenne / EMA",
+      "heures": 8,
+      "certificat": "aucun",
+      "lien": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en",
+      "notes": "Toujours en projet au 17/12/2026 : vérifier la publication finale."
+    },
+    {
+      "id": "p5-gamp-ai",
+      "phase": 5,
+      "type": "lecture",
+      "titre": "ISPE GAMP Guide: Artificial Intelligence",
+      "organisme": "ISPE",
+      "heures": 4,
+      "certificat": "aucun",
+      "lien": "https://ispe.org/publications/guidance-documents/gamp-guide-artificial-intelligence",
+      "notes": "Payant (975 $ non-membre) : à demander à l'employeur."
+    },
+    {
+      "id": "p5-ai-act",
+      "phase": 5,
+      "type": "lecture",
+      "titre": "EU AI Act (Règl. 2024/1689) + Digital Omnibus (Règl. 2026/1744)",
+      "organisme": "Union européenne",
+      "heures": 4,
+      "certificat": "aucun",
+      "lien": "https://www.regulation-ai.eu/en/omnibus/",
+      "notes": "Annexe III → 2 déc. 2027 ; IA dans les produits (dont DM) → 2 août 2028."
+    },
+    {
+      "id": "p5-fda-ema",
+      "phase": 5,
+      "type": "lecture",
+      "titre": "FDA guidance IA et décision réglementaire + principes EMA-FDA",
+      "organisme": "FDA / EMA",
+      "heures": 3,
+      "certificat": "aucun",
+      "lien": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological"
+    },
+    {
+      "id": "p5-nist-rmf",
+      "phase": 5,
+      "type": "lecture",
+      "titre": "NIST AI Risk Management Framework",
+      "organisme": "NIST",
+      "heures": 2,
+      "certificat": "aucun",
+      "lien": "https://www.nist.gov/itl/ai-risk-management-framework"
+    },
+    {
+      "id": "p5-dossier-validation",
+      "phase": 5,
+      "type": "projet",
+      "titre": "Projet final — Dossier de validation d'un système IA",
+      "organisme": "Portfolio",
+      "heures": 12,
+      "certificat": "portfolio",
+      "lien": "https://ispe.org/publications/guidance-documents/gamp-guide-artificial-intelligence",
+      "notes": "Appliqué au projet 2 ou 3. La pièce qui fera la différence en entretien.",
+      "taches": [
+        "Usage prévu et classification de criticité (Annex 22, AI Act)",
+        "URS",
+        "Analyse de risques",
+        "Gouvernance des données",
+        "Stratégie de test et critères d'acceptation",
+        "Plan de surveillance en production",
+        "Maîtrise des changements et du réentraînement"
+      ]
+    },
+    {
+      "id": "p5-article-linkedin",
+      "phase": 5,
+      "type": "projet",
+      "titre": "Article LinkedIn « Valider un système IA sous Annex 22 »",
+      "organisme": "Portfolio",
+      "heures": 2,
+      "certificat": "portfolio",
+      "lien": "https://www.linkedin.com/"
+    },
+    {
+      "id": "p6-ai103",
+      "phase": 6,
+      "type": "examen",
+      "titre": "AI-103 — Azure AI Apps and Agents Developer Associate",
+      "organisme": "Microsoft",
+      "heures": 0,
+      "certificat": "payant",
+      "optionnel": true,
+      "lien": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/",
+      "notes": "~165 $, en français, renouvellement annuel gratuit. Seulement si postes très techniques ou employeur payeur."
+    }
+  ]
+}

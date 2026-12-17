@@ -1,0 +1,14 @@
+{
+  "name": "Mon parcours IA",
+  "short_name": "Parcours IA",
+  "description": "Suivi de mes formations, certificats et projets IA",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#1f4fd1",
+  "lang": "fr",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

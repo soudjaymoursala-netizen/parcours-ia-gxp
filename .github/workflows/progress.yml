@@ -1,0 +1,38 @@
+name: Mettre à jour la progression
+
+on:
+  issues:
+    types: [opened, edited, closed, reopened, labeled, unlabeled, milestoned]
+  issue_comment:
+    types: [created, edited, deleted]
+  schedule:
+    - cron: "0 5 * * 1"   # chaque lundi, pour le calcul avance / retard
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: read
+
+concurrency:
+  group: progress
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Calculer la progression
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_progress.py
+      - name: Enregistrer
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md docs/data/progress.json
+          git diff --cached --quiet || git commit -m "Progression mise à jour"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

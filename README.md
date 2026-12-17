@@ -1,0 +1,60 @@
+# Mon parcours IA — suivi des formations
+
+Parcours de **8 mois à ~12 h/semaine (≈ 400 h)** pour devenir ingénieur CSV spécialisé
+**validation et gouvernance de systèmes IA en GxP** : 5 phases, 11 certificats gratuits,
+l'examen AI-901 et 4 projets pharma.
+Plan détaillé et sources : [document du parcours](https://claude.ai/artifact/MUvrjvU1cPLAuGqiAGZTDz).
+
+## Tableau de bord
+
+<!-- DASHBOARD:START -->
+_Le tableau de bord se remplit automatiquement après l'initialisation (voir ci-dessous)._
+<!-- DASHBOARD:END -->
+
+## Comment ça marche
+
+| Élément GitHub | Rôle dans le suivi |
+| --- | --- |
+| **Issue** | Une formation, un examen, une lecture ou un projet, avec son lien, ses heures prévues et son certificat |
+| **Milestone** | Une phase du parcours, avec sa date d'échéance et son jalon |
+| **Labels** | Type (`formation`, `projet`, `examen`, `lecture`), certificat, `en-cours`, `optionnel` |
+| **Commentaire `/log 1.5 note`** | Enregistre 1,5 h passée sur l'élément |
+| **Commentaire `/certificat https://…`** | Enregistre le lien de ton certificat |
+| **Issue fermée** | Élément terminé |
+| **Action « Mettre à jour la progression »** | Recalcule ce README et `docs/data/progress.json` à chaque changement |
+| **Site `docs/` (GitHub Pages)** | Tableau de bord web, utilisable sur PC et mobile, installable comme une application |
+
+Tout est stocké dans les issues : le site web, l'application mobile GitHub et github.com
+affichent la même chose, partout, sans base de données à maintenir.
+
+## Mise en route (une seule fois)
+
+1. **Initialiser** : onglet **Actions** → « Initialiser le suivi » → **Run workflow**.
+   Cela crée les labels, les 6 milestones et une issue par élément du parcours.
+2. **Activer le site** : **Settings → Pages** → Source « Deploy from a branch »,
+   branche `main`, dossier `/docs`. Le site sera à `https://<ton-compte>.github.io/parcours-ia-gxp/`.
+3. **Autoriser les modifications depuis le site** : crée un
+   [jeton fine-grained](https://github.com/settings/personal-access-tokens/new)
+   limité à ce dépôt, permission **Issues : Read and write**. Colle-le dans ⚙︎ Réglages du site
+   (une fois par appareil ; il reste dans le navigateur de l'appareil, jamais dans le dépôt).
+4. **Sur ton téléphone** : ouvre le site, puis « Ajouter à l'écran d'accueil ».
+   Tu peux aussi tout faire depuis l'application GitHub (commenter `/log 1`, fermer une issue).
+
+## Mettre à jour sa progression
+
+- **Depuis le site** : boutons `+1 h`, `+2 h`, `+ heures…` (avec une note), `Commencer`,
+  `✓ Terminé`, `Ajouter le certificat`, `✎` pour corriger le lien ou les heures prévues.
+- **Depuis GitHub** : commente `/log 2 module 3 fini` sur l'issue, ferme-la quand c'est fini.
+- **Ajouter une formation** : *New issue* → modèle « Ajouter une formation ».
+- **Changer le plan** (date de début, heures/semaine) : modifie `docs/data/parcours.json`.
+
+## Fichiers
+
+```
+docs/                 tableau de bord (HTML/CSS/JS, sans dépendance)
+docs/data/parcours.json   le plan : phases, éléments, liens, heures
+docs/data/progress.json   instantané de progression (mis à jour par l'action)
+scripts/setup_github.py   crée labels, milestones et issues depuis le plan
+scripts/update_progress.py recalcule la progression et ce README
+.github/workflows/    les deux actions GitHub
+```

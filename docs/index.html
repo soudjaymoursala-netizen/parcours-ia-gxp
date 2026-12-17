@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Mon parcours IA — suivi</title>
+  <meta name="description" content="Suivi de mon parcours de formation IA : formations, certificats, projets pharma GxP.">
+  <meta name="theme-color" content="#1f4fd1">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div>
+        <h1>Mon parcours IA</h1>
+        <p class="sub" id="subtitle">Formations, certificats et projets · ~12 h/semaine</p>
+      </div>
+      <div class="top-actions">
+        <span class="sync" id="sync" title="État de la synchronisation">…</span>
+        <button class="btn ghost" id="btn-refresh" aria-label="Rafraîchir">↻</button>
+        <button class="btn ghost" id="btn-settings" aria-label="Réglages">⚙︎</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="banner" id="banner" hidden></div>
+
+    <section class="kpis" id="kpis" aria-label="Indicateurs"></section>
+
+    <section class="card chart-card">
+      <div class="card-head">
+        <h2>Heures par semaine</h2>
+        <span class="muted" id="chart-note"></span>
+      </div>
+      <div id="chart" class="chart" role="img" aria-label="Heures d'étude par semaine"></div>
+      <details class="table-view">
+        <summary>Voir les données</summary>
+        <div id="chart-table"></div>
+      </details>
+    </section>
+
+    <section class="toolbar" aria-label="Filtres">
+      <div class="seg" role="tablist" id="filters">
+        <button class="on" data-f="tous">Tous</button>
+        <button data-f="afaire">À faire</button>
+        <button data-f="encours">En cours</button>
+        <button data-f="termine">Terminés</button>
+      </div>
+      <input type="search" id="search" placeholder="Rechercher une formation…" aria-label="Rechercher">
+    </section>
+
+    <section id="phases"></section>
+
+    <p class="foot muted">
+      Les données vivent dans les <a id="lnk-issues" href="#" target="_blank" rel="noopener">issues GitHub</a> du dépôt :
+      tout est synchronisé entre ton PC, ton téléphone et l'application GitHub.
+      <a id="lnk-plan" href="#" target="_blank" rel="noopener">Document du parcours</a>.
+    </p>
+  </main>
+
+  <!-- Réglages -->
+  <dialog id="dlg-settings">
+    <form method="dialog" class="dlg">
+      <h2>Réglages</h2>
+      <label>Dépôt GitHub
+        <input id="set-repo" placeholder="proprietaire/depot" autocomplete="off">
+      </label>
+      <label>Jeton d'accès (pour modifier ta progression)
+        <input id="set-token" type="password" placeholder="github_pat_…" autocomplete="off">
+      </label>
+      <p class="help">
+        Crée un <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">jeton « fine-grained »</a> :
+        accès au seul dépôt du parcours, permission <b>Issues : Read and write</b>, expiration 1 an.
+        Il reste enregistré uniquement sur cet appareil (à saisir une fois par appareil).
+      </p>
+      <div class="dlg-actions">
+        <button class="btn ghost" value="logout" id="set-logout">Oublier le jeton</button>
+        <span class="grow"></span>
+        <button class="btn ghost" value="cancel">Annuler</button>
+        <button class="btn primary" value="save" id="set-save">Enregistrer</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Saisie d'heures / certificat / modification -->
+  <dialog id="dlg-item">
+    <form method="dialog" class="dlg" id="item-form">
+      <h2 id="item-title">…</h2>
+      <div id="item-fields"></div>
+      <div class="dlg-actions">
+        <span class="grow"></span>
+        <button class="btn ghost" value="cancel">Annuler</button>
+        <button class="btn primary" value="ok">Valider</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
