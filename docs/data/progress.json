@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:39:09+00:00",
+ "generated_at": "2026-12-17T13:39:22+00:00",
  "milestones": [
   {
    "number": 1,
@@ -280,6 +280,300 @@
     "heures": 5.0,
     "lien": "https://www.kaggle.com/learn/intro-to-machine-learning",
     "organisme": "Kaggle (Google)",
+    "certificat": "gratuit",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 11,
+   "title": "Kaggle Learn — Intermediate Machine Learning",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/11",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "formation",
+    "certificat-gratuit"
+   ],
+   "milestone": 2,
+   "meta": {
+    "id": "p2-kaggle-inter-ml",
+    "phase": 2,
+    "type": "formation",
+    "heures": 5.0,
+    "lien": "https://www.kaggle.com/learn/intermediate-machine-learning",
+    "organisme": "Kaggle (Google)",
+    "certificat": "gratuit",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 12,
+   "title": "CS50's Introduction to AI with Python",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/12",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "formation",
+    "certificat-gratuit"
+   ],
+   "milestone": 2,
+   "meta": {
+    "id": "p2-cs50ai",
+    "phase": 2,
+    "type": "formation",
+    "heures": 60.0,
+    "lien": "https://cs50.harvard.edu/ai/",
+    "organisme": "Harvard",
+    "certificat": "gratuit",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 13,
+   "title": "Projet 2 — Détection d'anomalies sur données de procédé (SECOM)",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/13",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "projet"
+   ],
+   "milestone": 2,
+   "meta": {
+    "id": "p2-projet2",
+    "phase": 2,
+    "type": "projet",
+    "heures": 15.0,
+    "lien": "https://archive.ics.uci.edu/dataset/179/secom",
+    "organisme": "Portfolio",
+    "certificat": "portfolio",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 14,
+   "title": "LLM Course (Transformers, fine-tuning)",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/14",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "formation"
+   ],
+   "milestone": 3,
+   "meta": {
+    "id": "p3-hf-llm",
+    "phase": 3,
+    "type": "formation",
+    "heures": 35.0,
+    "lien": "https://huggingface.co/learn/llm-course",
+    "organisme": "Hugging Face",
+    "certificat": "aucun",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 15,
+   "title": "AI Agents Course",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/15",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "formation",
+    "certificat-gratuit"
+   ],
+   "milestone": 3,
+   "meta": {
+    "id": "p3-hf-agents",
+    "phase": 3,
+    "type": "formation",
+    "heures": 35.0,
+    "lien": "https://huggingface.co/learn/agents-course",
+    "organisme": "Hugging Face",
+    "certificat": "gratuit",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 16,
+   "title": "Short courses RAG et évaluation des LLM",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/16",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "formation"
+   ],
+   "milestone": 3,
+   "meta": {
+    "id": "p3-dlai-rag",
+    "phase": 3,
+    "type": "formation",
+    "heures": 10.0,
+    "lien": "https://www.deeplearning.ai/short-courses/",
+    "organisme": "DeepLearning.AI",
+    "certificat": "aucun",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 17,
+   "title": "Projet 3 — Assistant réglementaire GxP (RAG)",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/17",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "projet"
+   ],
+   "milestone": 3,
+   "meta": {
+    "id": "p3-projet3",
+    "phase": 3,
+    "type": "projet",
+    "heures": 20.0,
+    "lien": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en",
+    "organisme": "Portfolio",
+    "certificat": "portfolio",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 18,
+   "title": "Parcours Microsoft Learn AI-901",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/18",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "formation"
+   ],
+   "milestone": 4,
+   "meta": {
+    "id": "p4-mslearn-ai901",
+    "phase": 4,
+    "type": "formation",
+    "heures": 15.0,
+    "lien": "https://learn.microsoft.com/en-us/credentials/certifications/exams/AI-901",
+    "organisme": "Microsoft",
+    "certificat": "aucun",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 19,
+   "title": "Examen AI-901 — Azure AI Fundamentals",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/19",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "examen",
+    "certificat-payant"
+   ],
+   "milestone": 4,
+   "meta": {
+    "id": "p4-exam-ai901",
+    "phase": 4,
+    "type": "examen",
+    "heures": 0.0,
+    "lien": "https://learn.microsoft.com/en-us/credentials/certifications/exams/AI-901",
+    "organisme": "Microsoft",
+    "certificat": "payant",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 20,
+   "title": "Microsoft Applied Skills — agents Microsoft Foundry",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/20",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "formation",
+    "certificat-gratuit"
+   ],
+   "milestone": 4,
+   "meta": {
+    "id": "p4-applied-skills",
+    "phase": 4,
+    "type": "formation",
+    "heures": 15.0,
+    "lien": "https://learn.microsoft.com/en-gb/credentials/applied-skills",
+    "organisme": "Microsoft",
+    "certificat": "gratuit",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 21,
+   "title": "Déployer le projet 3 sur Azure AI Foundry",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/21",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "projet"
+   ],
+   "milestone": 4,
+   "meta": {
+    "id": "p4-deploy-projet3",
+    "phase": 4,
+    "type": "projet",
+    "heures": 20.0,
+    "lien": "https://ai.azure.com/",
+    "organisme": "Portfolio",
+    "certificat": "portfolio",
+    "optionnel": false
+   },
+   "logs": [],
+   "certificat_url": null
+  },
+  {
+   "number": 22,
+   "title": "Ethics of AI (MOOC)",
+   "url": "https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/22",
+   "state": "open",
+   "closed_at": null,
+   "en_cours": false,
+   "labels": [
+    "formation",
+    "certificat-gratuit"
+   ],
+   "milestone": 5,
+   "meta": {
+    "id": "p5-ethics-ai",
+    "phase": 5,
+    "type": "formation",
+    "heures": 15.0,
+    "lien": "https://ethics-of-ai.mooc.fi/",
+    "organisme": "Université d'Helsinki",
     "certificat": "gratuit",
     "optionnel": false
    },
