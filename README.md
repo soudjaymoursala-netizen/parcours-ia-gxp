@@ -12,9 +12,9 @@ Plan détaillé et sources : [document du parcours](https://claude.ai/artifact/M
 
 | Indicateur | Valeur |
 | --- | --- |
-| Heures | `░░░░░░░░░░░░░░░░░░░░` 0.0 / 400 h (0 %) |
+| Heures | `░░░░░░░░░░░░░░░░░░░░` 0 / 400 h (0 %) |
 | Éléments terminés | `░░░░░░░░░░░░░░░░░░░░` 0 / 28 (0 %) |
-| Certificats obtenus | 1 |
+| Certificats du parcours | 0 / 12 (+ 1 déjà acquis avant le parcours) |
 | Démarrage | 04/01/2027 |
 
 | Phase | Échéance | Terminé | Heures |
