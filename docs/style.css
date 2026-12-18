@@ -370,3 +370,22 @@ dialog::backdrop { background: rgba(8,10,30,.45); backdrop-filter: blur(4px); }
   .toolbar { top: 64px; }
   .seg button { padding: 7px 10px; }
 }
+
+/* Bootcamp Microsoft */
+.bootcamp .bar { margin-bottom: 16px; }
+.bc-next { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding: 16px; border-radius: var(--r-md, 14px); background: var(--primary-soft); margin-bottom: 14px; }
+.bc-next h3 { margin: 6px 0 4px; font-size: 1.08rem; }
+.bc-next p { margin: 0; text-transform: none; }
+.bc-all summary { cursor: pointer; font-weight: 600; padding: 6px 0; color: var(--primary); }
+.bc-week h4 { margin: 14px 0 6px; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--text-2); }
+.bc-week ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.bc-week li { display: grid; grid-template-columns: 150px 1fr auto; gap: 10px; align-items: center; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border); }
+.bc-week li.past { opacity: .55; }
+.bc-week li.next { border-color: var(--primary); box-shadow: 0 0 0 3px var(--primary-soft); }
+.bc-week li.ia { border-left: 3px solid var(--good); }
+.bc-date { font-size: .8rem; color: var(--text-2); }
+.bc-title { font-size: .9rem; }
+.bc-title .tag { padding: 1px 7px; font-size: .7rem; margin-left: 4px; }
+.bc-link { display: inline-flex; width: 32px; height: 32px; border-radius: 8px; align-items: center; justify-content: center; background: var(--primary-soft); color: var(--primary); }
+.bc-link svg.i { width: 14px; height: 14px; }
+@media (max-width: 640px) { .bc-week li { grid-template-columns: 1fr auto; } .bc-date { grid-column: 1 / -1; } }
