@@ -73,7 +73,7 @@
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const fmtH = (h) => (Math.round(h * 10) / 10).toLocaleString("fr-FR");
   const fmtDate = (d, o = { day: "numeric", month: "short", year: "numeric" }) => new Date(d).toLocaleDateString("fr-FR", o);
-  const DAY = 864e5, WEEK = 6048e5;
+  const HOUR = 36e5, DAY = 864e5, WEEK = 6048e5;
 
   // ---------- Thème ----------
   const THEMES = ["light", "dark", "auto"];
@@ -159,10 +159,51 @@
       logs: [], certificat_url: null })) };
   }
 
+  let BOOT = null;
+  async function loadBootcamp() {
+    try { BOOT = await fetch("data/bootcamp.json", { cache: "no-store" }).then((r) => r.json()); } catch (_) { BOOT = null; }
+  }
+  function renderBootcamp() {
+    const box = $("#bootcamp");
+    if (!BOOT || !box) return;
+    const now = new Date();
+    const at = (s) => new Date(`${s.date}T${s.debut}:00${s.utc_offset}`);
+    const ends = (s) => new Date(at(s).getTime() + HOUR);
+    const done = BOOT.sessions.filter((s) => ends(s) < now).length;
+    const next = BOOT.sessions.find((s) => ends(s) >= now);
+    const pct = (done / BOOT.sessions.length) * 100;
+    const hm = (s) => at(s).toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+    const link = (s, cls = "btn soft") => s.lien ? `<a class="${cls}" href="${esc(s.lien)}" target="_blank" rel="noopener">${ic("play")} Rejoindre</a>` : "";
+    const weeks = {};
+    BOOT.sessions.forEach((s) => (weeks[s.semaine] = weeks[s.semaine] || []).push(s));
+    const nextBlock = next ? `
+      <div class="bc-next">
+        <div><span class="eyebrow">${ic("calendar")} Prochaine session</span>
+          <h3>${esc(next.titre)}</h3>
+          <p class="muted">${fmtDate(at(next), { weekday: "long", day: "numeric", month: "long" })} · ${hm(next)} · Teams</p></div>
+        ${link(next, "btn primary")}
+      </div>` : `<p class="muted">Bootcamp terminé.</p>`;
+    box.innerHTML = `
+      <div class="card-head"><h2>${esc(BOOT.titre)}</h2><span class="muted small">${done} / ${BOOT.sessions.length} sessions passées · ${esc(BOOT.periode)}</span></div>
+      <div class="bar thin"><span style="width:${pct}%"></span></div>
+      ${nextBlock}
+      <details class="bc-all"><summary>Toutes les sessions (${BOOT.sessions.length})</summary>
+        ${Object.keys(weeks).map((w) => `<div class="bc-week"><h4>Semaine ${w}</h4><ul>${weeks[w].map((s) => `
+          <li class="${ends(s) < now ? "past" : s === next ? "next" : ""}${s.ia ? " ia" : ""}">
+            <span class="bc-date">${fmtDate(at(s), { weekday: "short", day: "numeric", month: "short" })} · ${hm(s)}</span>
+            <span class="bc-title">${esc(s.titre)}${s.ia ? ' <span class="tag good">IA</span>' : ""}</span>
+            ${s.lien ? `<a class="bc-link" href="${esc(s.lien)}" target="_blank" rel="noopener" aria-label="Ouvrir la session">${ic("play")}</a>` : ""}
+          </li>`).join("")}</ul></div>`).join("")}
+      </details>
+      <p class="muted small">${esc(BOOT.note)}</p>`;
+    box.hidden = false;
+  }
+
   async function load() {
     setSync("Synchronisation…");
     $("#btn-refresh").classList.add("spin");
     if (!PLAN) PLAN = await fetch("data/parcours.json", { cache: "no-store" }).then((r) => r.json());
+    if (!BOOT) await loadBootcamp();
     $("#lnk-plan").href = PLAN.document_source;
     $("#lnk-issues").href = `https://github.com/${REPO}/issues`;
     banner("");
@@ -274,6 +315,7 @@
     ].join("");
 
     renderTimeline(cur);
+    renderBootcamp();
     renderCerts(certItems);
     renderChart(perWeek);
     renderPhases(cur);

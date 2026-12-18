@@ -1,0 +1,607 @@
+{
+ "titre": "Bootcamp Microsoft Datacenter Academy",
+ "periode": "11 janv. → 6 avr. 2027 · cohorte 2",
+ "note": "Inscrit aux 60 sessions avec l'adresse de candidature. Rejoindre avec cette même adresse pour être compté présent et recevoir les enregistrements. Gratuit, sans certification annoncée.",
+ "sessions": [
+  {
+   "n": 1,
+   "semaine": 1,
+   "date": "2027-01-11",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Kick-off: Your Bootcamp Journey",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.35efa2aa-dc7f-47dd-81df-b75dccf31401@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 2,
+   "semaine": 1,
+   "date": "2027-01-12",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "The Cloud, Explained",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.1081dce2-1d87-4fd5-843b-739fe0056e75@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 3,
+   "semaine": 1,
+   "date": "2027-01-13",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Inside a Datacenter: Virtual Tour",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.5e3be203-58bf-42ef-a5fe-2d0155c10b02@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 4,
+   "semaine": 1,
+   "date": "2027-01-14",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Datacenters 101: From Mainframe to Cloud",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.6537d7fe-b6db-42c0-9cf4-f1cc8eb6be45@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 5,
+   "semaine": 1,
+   "date": "2027-01-15",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Designing a Datacenter: Site, Layout & Topology",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.54cf6af5-13d8-45fd-a55f-471dd5906691@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 6,
+   "semaine": 2,
+   "date": "2027-01-18",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Growth Mindset: Learning to Learn",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.fa16c1b0-ef55-45d4-9dba-3853f74958dd@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 7,
+   "semaine": 2,
+   "date": "2027-01-19",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Inside the Rack: Servers & Storage",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.c4f5ef45-614f-4de4-b0c7-887458461150@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 8,
+   "semaine": 2,
+   "date": "2027-01-20",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Inside the Rack: Networking & Connectivity",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.b52d340a-4d72-468b-8987-8b5ce81fed66@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 9,
+   "semaine": 2,
+   "date": "2027-01-21",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Keeping the Lights On: Monitoring & KPIs",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.edaf58c1-7feb-4362-bd07-b98a6730d140@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 10,
+   "semaine": 2,
+   "date": "2027-01-22",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Keeping the Lights On: Maintenance & Recovery",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.8e65ce09-43f2-4118-8c26-1f5edbf8552a@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 11,
+   "semaine": 3,
+   "date": "2027-01-25",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Sustainability in Datacenters: Energy, Cooling & Water",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.d5837d1a-8216-4e31-8456-70963bd5822a@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 12,
+   "semaine": 3,
+   "date": "2027-01-26",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Datacenters & Communities: Jobs and Local Impact",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.08b2e1e6-1d51-41c2-a0ec-9a315108a1d2@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 13,
+   "semaine": 3,
+   "date": "2027-01-27",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Safety First: Environment, Health & Safety",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.c53220aa-59f6-4f6b-91fc-437e24bd83bd@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 14,
+   "semaine": 3,
+   "date": "2027-01-28",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Guarding the Site: Physical Security",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.77b1d4b1-56f4-452e-b6a6-b44a5f4ba003@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 15,
+   "semaine": 3,
+   "date": "2027-01-29",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Guarding the Data: Cyber Security",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.a9aee1c0-73c7-48cd-b80b-db29fe510062@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 16,
+   "semaine": 4,
+   "date": "2027-02-01",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "CV Clinic 1: Building Your CV",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.f8d3d5c5-8a0f-4135-aa03-3a61868fff55@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 17,
+   "semaine": 4,
+   "date": "2027-02-02",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "AI 101: Why AI Needs Different Datacenters",
+   "ia": true,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.9eb6e8a5-d818-49f6-b7cf-6909731bff6c@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 18,
+   "semaine": 4,
+   "date": "2027-02-03",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "AI Hardware: GPUs, Chips & Fast Networks",
+   "ia": true,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.a8b4565b-9033-4d46-a817-9f632d38a214@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 19,
+   "semaine": 4,
+   "date": "2027-02-04",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Powering & Cooling the AI Datacenter",
+   "ia": true,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.76e42696-ac1f-419c-aab2-b438f70c523e@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 20,
+   "semaine": 4,
+   "date": "2027-02-05",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "AI in Production: Deploy, Scale, Optimize",
+   "ia": true,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.f57fa33b-43f4-4e73-94be-03f867e8dd1c@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 21,
+   "semaine": 5,
+   "date": "2027-02-08",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Securing AI Infrastructure: Resilience & Compliance",
+   "ia": true,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.7641f594-c5a2-4abd-a863-012cb363155c@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 22,
+   "semaine": 5,
+   "date": "2027-02-09",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Light Up Your LinkedIn",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.5c74427f-995d-47ea-8a22-41e7a0cc4a5f@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 23,
+   "semaine": 5,
+   "date": "2027-02-10",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Handling Conflict Constructively",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.55268b8c-3854-4da1-9814-901ae00a78bc@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 24,
+   "semaine": 5,
+   "date": "2027-02-11",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Winning as a Team",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.433c563a-15f2-44ae-a55a-68fa7371fe29@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 25,
+   "semaine": 5,
+   "date": "2027-02-12",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Mentors, Coaches & Sponsors",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.16706a4d-3ce0-45be-aba6-0f8072e88bbb@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 26,
+   "semaine": 6,
+   "date": "2027-02-15",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Building Your Professional Network",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.7aec84ef-256c-4087-817b-6766d9e1a4ba@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 27,
+   "semaine": 6,
+   "date": "2027-02-16",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Introduction to the Role: Datacenter Technician",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.2ad36856-5a67-4c57-9dae-546de86ced9a@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 28,
+   "semaine": 6,
+   "date": "2027-02-17",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Main Components: Identify & Replace",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.6f353aab-3232-49aa-ab9f-35030194b5c4@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 29,
+   "semaine": 6,
+   "date": "2027-02-18",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Deploying New Hardware",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.3aa6d62f-0a31-4554-9dab-f6f75c9b6411@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 30,
+   "semaine": 6,
+   "date": "2027-02-19",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Live Lab: Rack & Deploy",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.d2c7729b-15b8-4154-bd02-a92c8519f6c6@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 31,
+   "semaine": 7,
+   "date": "2027-02-22",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Break-Fix: Diagnose & Repair",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.f0e9c196-93fc-4d40-b948-82b73c36f47b@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 32,
+   "semaine": 7,
+   "date": "2027-02-23",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Live Lab: Server Hardware",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.485f427f-f9c1-4058-8ef9-33bc6b1559af@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 33,
+   "semaine": 7,
+   "date": "2027-02-24",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Network Hardware Essentials",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.3e086872-129b-4e3a-9078-10e8e86ebecd@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 34,
+   "semaine": 7,
+   "date": "2027-02-25",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Live Lab: Cabling the Network",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.20b170c7-7ad0-4eed-a03e-581e8a579635@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 35,
+   "semaine": 7,
+   "date": "2027-02-26",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Storage & Hot-Swap: Handling Data-Bearing Devices",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.436b8d89-b75b-4d40-9a18-74b407049d37@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 36,
+   "semaine": 8,
+   "date": "2027-03-01",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Ticket Lab: Solving Real-World Faults",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.e1070350-8848-453b-8094-12de868db280@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 37,
+   "semaine": 8,
+   "date": "2027-03-02",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Decommissioning: Retiring Hardware Safely",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.f6a3477a-1601-43c5-8bf7-b0315e4e569a@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 38,
+   "semaine": 8,
+   "date": "2027-03-03",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Redundancy: Designing Out Downtime",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.388e0b42-5562-4dea-a265-4d36f9f3dd5e@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 39,
+   "semaine": 8,
+   "date": "2027-03-04",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Ask a Datacenter Technician (Open Mic)",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.52e7faa2-70bb-414f-9bc7-714a93b43813@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 40,
+   "semaine": 8,
+   "date": "2027-03-05",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Introduction to the Role: Datacenter Inventory & Asset Technician",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.4e0965a8-d63f-43a7-8df4-7812a2f28df8@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 41,
+   "semaine": 9,
+   "date": "2027-03-08",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Working Safely: Tools, PPE & Materials Handling",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.1c883814-a15e-4027-9e7c-d190d922a44d@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 42,
+   "semaine": 9,
+   "date": "2027-03-09",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "From Dock to Shelf: Receiving & Inventory",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.12d3022c-5413-41e2-af8b-44bb40da870f@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 43,
+   "semaine": 9,
+   "date": "2027-03-10",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Outbound: Returns, Data Devices & Shipping",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.4d15a86a-c397-4ca0-ac9a-7a49c8fceda0@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 44,
+   "semaine": 9,
+   "date": "2027-03-11",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Ask an Inventory & Asset Technician (Open Mic)",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.cf9859f5-78fc-4f15-b4d0-531f8247ab73@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 45,
+   "semaine": 9,
+   "date": "2027-03-12",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Introduction to the Role: Critical Environment Technician",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.719ebb09-5319-4af7-95ee-248da9aecce7@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 46,
+   "semaine": 10,
+   "date": "2027-03-15",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Mechanical Systems: Keeping It Cool",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.fbd25caa-d261-45c5-aa2b-372326b2623b@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 47,
+   "semaine": 10,
+   "date": "2027-03-16",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Powering the Datacenter: Electrical I",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.a37bc010-3f03-4c21-bb4f-983c3a6cb386@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 48,
+   "semaine": 10,
+   "date": "2027-03-17",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Powering the Datacenter: Electrical II",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.5224179a-5bda-424c-af25-4e691ecfb410@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 49,
+   "semaine": 10,
+   "date": "2027-03-18",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Air & Humidity: Psychrometrics in Practice",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.763cdc48-87a3-4802-9e80-d8258cfa9c33@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 50,
+   "semaine": 10,
+   "date": "2027-03-19",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Running the Building: Controls & Automation",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.00bfb179-716d-456c-992b-754bb34acdfa@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 51,
+   "semaine": 11,
+   "date": "2027-03-22",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Ask a Critical Environment Technician (Open Mic)",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.de9fa74c-bf6b-4881-944e-cc5b313f8efd@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 52,
+   "semaine": 11,
+   "date": "2027-03-23",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "CV Clinic 2: Live Feedback from Recruiters",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.f9985a79-bd28-497a-bfcb-9ce6a06bef55@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 53,
+   "semaine": 11,
+   "date": "2027-03-24",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Interview Ready: Formats & the STAR Method",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.b78c3fa7-7634-4dd0-b6e9-1d055333a0d6@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 54,
+   "semaine": 11,
+   "date": "2027-03-25",
+   "debut": "17:00",
+   "utc_offset": "+01:00",
+   "titre": "Interview Ready: Through the Hiring Manager's Eyes",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.68818e85-7a22-4355-bc66-e77ff201e397@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 55,
+   "semaine": 12,
+   "date": "2027-03-30",
+   "debut": "17:00",
+   "utc_offset": "+02:00",
+   "titre": "Career Paths: Before Go-Live",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.17acf135-118e-4fb8-a281-fea4e6d06f35@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 56,
+   "semaine": 12,
+   "date": "2027-03-31",
+   "debut": "17:00",
+   "utc_offset": "+02:00",
+   "titre": "Career Paths: Operations & Beyond (Part 1)",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.d26a0d0e-9485-45b8-96e5-4d8be170bd09@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 57,
+   "semaine": 12,
+   "date": "2027-04-01",
+   "debut": "17:00",
+   "utc_offset": "+02:00",
+   "titre": "Career Paths: Operations & Beyond (Part 2)",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.a46f1ce4-cac2-4b32-8eee-7d3b1720c0a9@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 58,
+   "semaine": 12,
+   "date": "2027-04-02",
+   "debut": "17:00",
+   "utc_offset": "+02:00",
+   "titre": "Partner Placeholder",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.6341000b-5cbe-4b50-af95-932f4ed64746@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 59,
+   "semaine": 13,
+   "date": "2027-04-05",
+   "debut": "17:00",
+   "utc_offset": "+02:00",
+   "titre": "Partner Placeholder",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.00e4b59f-1583-42b4-aecb-868e3fd3c17f@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  },
+  {
+   "n": 60,
+   "semaine": 13,
+   "date": "2027-04-06",
+   "debut": "17:00",
+   "utc_offset": "+02:00",
+   "titre": "Career Fair",
+   "ia": false,
+   "lien": "https://msit.events.teams.microsoft.com/event/msit.f25304bd-ddf8-4b00-8d7e-6dc08a71aa9f@72f988bf-86f1-41af-91ab-2d7cd011db47"
+  }
+ ]
+}

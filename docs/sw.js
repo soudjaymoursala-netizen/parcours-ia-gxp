@@ -1,6 +1,6 @@
 // Cache de l'interface pour un usage hors ligne ; les données GitHub passent toujours par le réseau.
-const CACHE = "validia-v2";
-const SHELL = ["./", "index.html", "style.css", "app.js", "config.js", "icon.svg", "manifest.webmanifest", "data/parcours.json", "data/progress.json"];
+const CACHE = "validia-v3";
+const SHELL = ["./", "index.html", "style.css", "app.js", "config.js", "icon.svg", "manifest.webmanifest", "data/parcours.json", "data/progress.json", "data/bootcamp.json"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== CACHE).map((k) => caches.delete(k)))).then(() => self.clients.claim()));

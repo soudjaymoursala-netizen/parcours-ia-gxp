@@ -17,7 +17,7 @@
     // Applique le thème avant l'affichage pour éviter un flash.
     (function () { var t = localStorage.getItem("pia_theme") || "auto"; document.documentElement.dataset.theme = t; })();
   </script>
-  <link rel="stylesheet" href="style.css?v=1797518998">
+  <link rel="stylesheet" href="style.css?v=1797614258">
 </head>
 <body>
   <header class="topbar">
@@ -53,6 +53,8 @@
       <div class="card-head"><h2>Feuille de route</h2><span class="muted small" id="tl-note"></span></div>
       <ol class="timeline" id="timeline"></ol>
     </section>
+
+    <section class="card bootcamp" id="bootcamp" aria-label="Bootcamp Microsoft" hidden></section>
 
     <section class="duo">
       <div class="card chart-card">
@@ -139,7 +141,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <div class="confetti" id="confetti" aria-hidden="true"></div>
 
-  <script src="config.js?v=1797518998"></script>
-  <script src="app.js?v=1797518998"></script>
+  <script src="config.js?v=1797614258"></script>
+  <script src="app.js?v=1797614258"></script>
 </body>
 </html>
