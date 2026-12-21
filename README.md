@@ -1,6 +1,6 @@
 # Mon parcours IA — suivi des formations
 
-Parcours de **8 mois à ~12 h/semaine (≈ 400 h)** pour devenir ingénieur CSV spécialisé
+Parcours de **~10 mois à ~12 h/semaine (≈ 520 h, déc. 2026 → oct. 2027)** pour devenir ingénieur CSV spécialisé
 **validation et gouvernance de systèmes IA en GxP** : 5 phases, 12 certificats gratuits,
 l'examen AI-901 et 4 projets pharma.
 Plan détaillé et sources : [document du parcours](https://claude.ai/artifact/MUvrjvU1cPLAuGqiAGZTDz).

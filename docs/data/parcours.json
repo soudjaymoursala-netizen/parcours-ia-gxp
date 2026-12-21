@@ -7,42 +7,42 @@
     {
       "num": 1,
       "titre": "Phase 1 — Python, données et fondamentaux",
-      "echeance": "2027-02-28",
+      "echeance": "2027-04-30",
       "heures": 220,
       "jalon": "6 certificats gratuits (CS50x, CS50P, 3 Kaggle, Elements of AI) + projet 1 en ligne."
     },
     {
       "num": 2,
       "titre": "Phase 2 — Machine Learning",
-      "echeance": "2027-04-30",
+      "echeance": "2027-06-30",
       "heures": 100,
       "jalon": "CS50 AI + 2 Kaggle (Intro ML, Intermediate ML) + projet 2."
     },
     {
       "num": 3,
       "titre": "Phase 3 — IA générative, RAG et agents",
-      "echeance": "2027-06-30",
+      "echeance": "2027-08-31",
       "heures": 100,
       "jalon": "Certificat Hugging Face Agents + projet 3 avec rapport d'évaluation."
     },
     {
       "num": 4,
       "titre": "Phase 4 — Microsoft Azure AI",
-      "echeance": "2027-07-31",
+      "echeance": "2027-09-30",
       "heures": 50,
       "jalon": "AI-901 réussi + Applied Skills + projet 3 déployé sur Azure AI Foundry."
     },
     {
       "num": 5,
       "titre": "Phase 5 — Validation et gouvernance de l'IA en GxP",
-      "echeance": "2027-08-31",
+      "echeance": "2027-10-31",
       "heures": 50,
       "jalon": "Certificat Ethics of AI + dossier de validation publié + article LinkedIn."
     },
     {
       "num": 6,
       "titre": "Option — AI-103 (mois 9)",
-      "echeance": "2027-09-30",
+      "echeance": "2027-11-30",
       "heures": 0,
       "jalon": "Certification Azure AI Apps and Agents Developer Associate (optionnelle)."
     }
