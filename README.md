@@ -8,25 +8,25 @@ Plan détaillé et sources : [document du parcours](https://claude.ai/artifact/M
 ## Tableau de bord
 
 <!-- DASHBOARD:START -->
-**Mis à jour :** 17/12/2026 · [Ouvrir le tableau de bord](https://soudjaymoursala-netizen.github.io/parcours-ia-gxp/)
+**Mis à jour :** 21/12/2026 · [Ouvrir le tableau de bord](https://soudjaymoursala-netizen.github.io/parcours-ia-gxp/)
 
 | Indicateur | Valeur |
 | --- | --- |
-| Heures | `░░░░░░░░░░░░░░░░░░░░` 0 / 400 h (0 %) |
-| Éléments terminés | `░░░░░░░░░░░░░░░░░░░░` 0 / 28 (0 %) |
-| Certificats du parcours | 0 / 12 (+ 1 déjà acquis avant le parcours) |
-| Démarrage | 04/01/2027 |
+| Heures | `░░░░░░░░░░░░░░░░░░░░` 0 / 520 h (0 %) |
+| Éléments terminés | `░░░░░░░░░░░░░░░░░░░░` 0 / 29 (0 %) |
+| Certificats du parcours | 0 / 13 (+ 1 déjà acquis avant le parcours) |
+| Rythme (12 h/sem) | 0 h d'avance sur le plan |
 
 | Phase | Échéance | Terminé | Heures |
 | --- | --- | --- | --- |
-| Phase 1 — Python, données et fondamentaux | 28/02/2027 | 0/7 | `░░░░░░░░░░` 0/100 h |
+| Phase 1 — Python, données et fondamentaux | 28/02/2027 | 0/8 | `░░░░░░░░░░` 0/220 h |
 | Phase 2 — Machine Learning | 30/04/2027 | 0/5 | `░░░░░░░░░░` 0/100 h |
 | Phase 3 — IA générative, RAG et agents | 30/06/2027 | 0/4 | `░░░░░░░░░░` 0/100 h |
 | Phase 4 — Microsoft Azure AI | 31/07/2027 | 0/4 | `░░░░░░░░░░` 0/50 h |
 | Phase 5 — Validation et gouvernance de l'IA en GxP | 31/08/2027 | 0/8 | `░░░░░░░░░░` 0/50 h |
 | Option — AI-103 (mois 9) | 30/09/2027 | 0/1 | `░░░░░░░░░░` 0/0 h |
 
-**Prochaines étapes :** [CS50's Introduction to Programming with Python (CS50P)](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/2) · [Kaggle Learn — Python](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/3) · [Kaggle Learn — Pandas](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/4)
+**Prochaines étapes :** [CS50x — Introduction to Computer Science](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/32) · [CS50's Introduction to Programming with Python (CS50P)](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/2) · [Kaggle Learn — Python](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/3)
 <!-- DASHBOARD:END -->
 
 ## Comment ça marche
