@@ -68,6 +68,7 @@ def body_for(el):
         f"organisme: {el['organisme']}",
         f"certificat: {el['certificat']}",
         f"optionnel: {'oui' if el.get('optionnel') else 'non'}",
+    ] + ([f"ordre: {el['ordre']}"] if "ordre" in el else []) + [
         "-->",
     ]
     return "\n".join(lines)

@@ -1,6 +1,6 @@
 {
   "titre": "Parcours IA gratuit et certifiant — profil CSV pharma",
-  "debut": "2027-01-04",
+  "debut": "2026-12-21",
   "heures_par_semaine": 12,
   "document_source": "https://claude.ai/artifact/MUvrjvU1cPLAuGqiAGZTDz",
   "phases": [
@@ -8,8 +8,8 @@
       "num": 1,
       "titre": "Phase 1 — Python, données et fondamentaux",
       "echeance": "2027-02-28",
-      "heures": 100,
-      "jalon": "5 certificats gratuits (CS50P, 3 Kaggle, Elements of AI) + projet 1 en ligne."
+      "heures": 220,
+      "jalon": "6 certificats gratuits (CS50x, CS50P, 3 Kaggle, Elements of AI) + projet 1 en ligne."
     },
     {
       "num": 2,
@@ -59,6 +59,18 @@
       "lien": "https://www.linkedin.com/learning/paths/career-essentials-in-generative-ai-by-microsoft-and-linkedin",
       "deja_fait": true,
       "notes": "Déjà obtenue avant le parcours."
+    },
+    {
+      "id": "p1-cs50x",
+      "phase": 1,
+      "ordre": 0,
+      "type": "formation",
+      "titre": "CS50x — Introduction to Computer Science",
+      "organisme": "Harvard",
+      "heures": 120,
+      "certificat": "gratuit",
+      "lien": "https://cs50.harvard.edu/x/",
+      "notes": "Recommandé avant CS50P : C, algorithmes, mémoire, puis Python, SQL et web. Harvard annonce 10 à 20 h par semaine sur une douzaine de semaines. Certificat CS50 gratuit ; certificat edX vérifié payant (facultatif). Commencé le 21/12/2026."
     },
     {
       "id": "p1-cs50p",

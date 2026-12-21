@@ -148,7 +148,8 @@
       items.push({ number: iss.number, title: iss.title, url: iss.html_url, state: iss.state, closed_at: iss.closed_at,
         en_cours: labels.includes("en-cours"), labels, milestone: iss.milestone ? iss.milestone.number : null, meta, logs, certificat_url: cert });
     }
-    items.sort((a, b) => a.meta.phase - b.meta.phase || a.number - b.number);
+    const ord = (i) => (i.meta.ordre !== undefined && i.meta.ordre !== "" ? parseFloat(i.meta.ordre) : 100 + i.number);
+    items.sort((a, b) => a.meta.phase - b.meta.phase || ord(a) - ord(b) || a.number - b.number);
     return { generated_at: new Date().toISOString(), items,
       milestones: milestones.map((m) => ({ number: m.number, title: m.title, due_on: m.due_on, description: m.description })) };
   }

@@ -75,7 +75,7 @@ def build():
             "logs": logs,
             "certificat_url": cert,
         })
-    items.sort(key=lambda i: (i["meta"]["phase"], i["number"]))
+    items.sort(key=lambda i: (i["meta"]["phase"], float(i["meta"].get("ordre", 100 + i["number"])), i["number"]))
     ms = [{"number": m["number"], "title": m["title"], "due_on": m["due_on"],
            "description": m["description"]} for m in milestones]
     ms.sort(key=lambda m: m["due_on"] or "")
