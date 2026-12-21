@@ -19,12 +19,12 @@ Plan détaillé et sources : [document du parcours](https://claude.ai/artifact/M
 
 | Phase | Échéance | Terminé | Heures |
 | --- | --- | --- | --- |
-| Phase 1 — Python, données et fondamentaux | 28/02/2027 | 0/8 | `░░░░░░░░░░` 0/220 h |
-| Phase 2 — Machine Learning | 30/04/2027 | 0/5 | `░░░░░░░░░░` 0/100 h |
-| Phase 3 — IA générative, RAG et agents | 30/06/2027 | 0/4 | `░░░░░░░░░░` 0/100 h |
-| Phase 4 — Microsoft Azure AI | 31/07/2027 | 0/4 | `░░░░░░░░░░` 0/50 h |
-| Phase 5 — Validation et gouvernance de l'IA en GxP | 31/08/2027 | 0/8 | `░░░░░░░░░░` 0/50 h |
-| Option — AI-103 (mois 9) | 30/09/2027 | 0/1 | `░░░░░░░░░░` 0/0 h |
+| Phase 1 — Python, données et fondamentaux | 30/04/2027 | 0/8 | `░░░░░░░░░░` 0/220 h |
+| Phase 2 — Machine Learning | 30/06/2027 | 0/5 | `░░░░░░░░░░` 0/100 h |
+| Phase 3 — IA générative, RAG et agents | 31/08/2027 | 0/4 | `░░░░░░░░░░` 0/100 h |
+| Phase 4 — Microsoft Azure AI | 30/09/2027 | 0/4 | `░░░░░░░░░░` 0/50 h |
+| Phase 5 — Validation et gouvernance de l'IA en GxP | 31/10/2027 | 0/8 | `░░░░░░░░░░` 0/50 h |
+| Option — AI-103 (mois 9) | 30/11/2027 | 0/1 | `░░░░░░░░░░` 0/0 h |
 
 **Prochaines étapes :** [CS50x — Introduction to Computer Science](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/32) · [CS50's Introduction to Programming with Python (CS50P)](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/2) · [Kaggle Learn — Python](https://github.com/soudjaymoursala-netizen/parcours-ia-gxp/issues/3)
 <!-- DASHBOARD:END -->
